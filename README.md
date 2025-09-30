@@ -13,7 +13,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="CSharp" 
     title="C#"
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
 />
@@ -21,7 +21,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="DotNet" 
     title=".NET"
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"
 />
@@ -29,7 +29,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
   align="left" 
   alt="SQLServer"
   title="SQLServer" 
-  width="30px" 
+  width="60px" 
   style="padding-right: 10px;" 
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg"
 />
@@ -37,7 +37,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="HTML"
     title="HTML" 
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
 />
@@ -45,7 +45,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="CSS" 
     title="CSS"
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
@@ -53,7 +53,7 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="JavaScript" 
     title="JavaScript"
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
@@ -61,19 +61,20 @@ Feel free to reach out if you want to have a chat, or visit any of my social med
     align="left" 
     alt="React"
     title="React" 
-    width="30px" 
+    width="60px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
   />
   <img 
     align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
+    alt="C" 
+    title="C"
+    width="60px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
   />
   <br/><br/>
+  <p>---</p>
   <img 
       alt="GitHub Stats" 
       height="300" 
